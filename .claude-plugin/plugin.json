@@ -1,0 +1,15 @@
+{
+  "name": "content-atlas-reels",
+  "displayName": "Content Atlas Reels",
+  "version": "1.0.0",
+  "description": "Study Instagram reels against the creator's own normal: check whether a reel is an outlier, work out why it did well, read its early views, write hooks and plan your next one. Uses figures from a study of 3,217 reels.",
+  "author": { "name": "Content Atlas", "url": "https://contentatlas.ai" },
+  "homepage": "https://contentatlas.ai/guides",
+  "repository": "https://github.com/subhan-io/content-atlas-reels",
+  "documentationUrl": "https://github.com/subhan-io/content-atlas-reels#readme",
+  "supportUrl": "https://github.com/subhan-io/content-atlas-reels/issues",
+  "privacyPolicyUrl": "https://contentatlas.ai/privacy",
+  "icon": "./icon.png",
+  "license": "MIT",
+  "keywords": ["instagram", "reels", "hooks", "outliers", "short-form video", "content strategy", "creators"]
+}
