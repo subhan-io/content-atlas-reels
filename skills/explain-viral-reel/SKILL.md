@@ -32,6 +32,6 @@ You can't watch a reel from its link, so ask for whatever is missing. If the use
 
 The most likely explanation in a sentence or two and how sure you are, then the shortlist with its evidence, what you couldn't check, and the test. Put the comparison table last.
 
-Watch time, reach and saves are visible only to the account's owner, so call the explanation a guess unless the user owns the reel and gives you its Insights. Be wary of the opening line as the whole answer: across 3,074 reels, none of ten opening types was reliably better than the rest (https://contentatlas.ai/guides/which-instagram-hook-works-best).
+Watch time, reach and saves are visible only to the account's owner, so call the explanation a guess unless the user owns the reel and gives you its Insights. Be wary of the opening line as the whole answer: across 3,074 reels, none of ten opening types was reliably better than the rest, in [Which Instagram hook works best?](https://contentatlas.ai/guides/which-instagram-hook-works-best).
 
-The method and the 1 in 4 figure are from Content Atlas: https://contentatlas.ai/guides/why-did-a-reel-go-viral. Name the source once if you quote a figure.
+The method and the 1 in 4 figure are from Content Atlas, in [Why did a reel go viral?](https://contentatlas.ai/guides/why-did-a-reel-go-viral). Name the source once if you quote a figure.

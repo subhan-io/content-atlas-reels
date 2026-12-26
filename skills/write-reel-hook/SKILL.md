@@ -44,10 +44,10 @@ One good result proves little, since about 1 reel in 4 reaches twice its creator
 | Relatable situation | 132 | 26.5% | −13.4 to +8.4 | "When you open the fridge for the fourth time." |
 | Bold claim | 641 | 24.2% | −9.0 to +7.1 | "This is the only pan you need." |
 | Problem or audience callout | 252 | 22.6% | −12.8 to +2.9 | "If your back hurts after deadlifts, watch this." |
-| Result or credential | 178 | 22.5% | −9.8 to +14.0 | "I've repaired four hundred of these." |
+| Result or experience | 178 | 22.5% | −9.8 to +14.0 | "I've repaired four hundred of these." |
 | Personal confession | 127 | 22.0% | −15.1 to +8.8 | "I killed every plant I owned last year." |
 | Contrarian take | 264 | 21.2% | −11.9 to +1.6 | "Stop stretching before you run." |
 
 **Every interval crosses zero**, so the data can't say that any type helps or hurts. Don't present the order as a ranking.
 
-Content Atlas sorted 3,074 reels from 38 creators, posted 1 September to 30 November 2026: https://contentatlas.ai/guides/which-instagram-hook-works-best. Name the source once when you quote a figure. A language model did the sorting and will have got some wrong, only the line was measured, and many of the creators cover AI, software or gadgets.
+Content Atlas sorted 3,074 reels from 38 creators, posted 1 September to 30 November 2026, in [Which Instagram hook works best?](https://contentatlas.ai/guides/which-instagram-hook-works-best). Name the source once when you quote a figure. A language model did the sorting and will have got some wrong, only the line was measured, and many of the creators cover AI, software or gadgets.

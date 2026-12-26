@@ -16,6 +16,8 @@ We make Content Atlas, a searchable library of creators' posts, and the figures 
 
 ## Try it
 
+Ask in your own words. You don't need to name a skill.
+
 > Here are the views on this creator's last 24 reels. Which ones are outliers? 12400, 9800, 88000, …
 
 > My reel has 6,200 views after one day and I usually get about 4,000. How is it doing?
@@ -38,11 +40,7 @@ We chose the creators in our figures, and many of them make videos about AI, sof
 
 ## Data and privacy
 
-The plugin is a set of written instructions, with no scripts, hooks or connectors. It doesn't sign in to Instagram or send us anything. What you paste goes to Claude, like the rest of your chat. See the [privacy policy](https://github.com/subhan-io/content-atlas-reels/blob/main/PRIVACY.md).
-
-## Install
-
-Add Content Atlas Reels from the plugin directory in Claude, then ask one of the questions above. You don't need to name a skill. For Claude Code, follow Anthropic's [guide to installing plugins](https://code.claude.com/docs/en/plugins/install).
+The plugin is a set of written instructions and contains no code. It doesn't sign in to Instagram or send us anything. What you paste goes to Claude, like the rest of your chat. See the [privacy policy](https://github.com/subhan-io/content-atlas-reels/blob/main/PRIVACY.md).
 
 ## Help
 

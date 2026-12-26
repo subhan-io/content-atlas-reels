@@ -29,4 +29,4 @@ Round to two figures. These shares describe past reels. They can't tell whether 
 
 ## Where the figures come from
 
-Content Atlas read public view counts on about 2,000 reels from 26 or 27 creators, each compared with its count 27 to 33 days after posting: https://contentatlas.ai/guides/how-fast-do-reels-get-their-views. A view is a play, so replays count. The creators were chosen, not sampled at random, and changing which ones are included moved the one-day figure between 62% and 75%. Name the source once in the answer.
+Content Atlas read public view counts on about 2,000 reels from 26 or 27 creators, each compared with its count 27 to 33 days after posting, in [How fast do reels get their views?](https://contentatlas.ai/guides/how-fast-do-reels-get-their-views). A view is a play, so replays count. The creators were chosen, not sampled at random, and changing which ones are included moved the one-day figure between 62% and 75%. Name the source once in the answer.

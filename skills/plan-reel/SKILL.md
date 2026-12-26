@@ -27,4 +27,4 @@ If there are no examples, plan from the subject and say so. Ask for anything els
 
 The plan table and total length, what you borrowed and from which example, a list of what to film, and a caption with one ask at most. Offer other openings through the `write-reel-hook` skill.
 
-Leave out promises about views. If the user asks how it will do, say that about 1 reel in 4 reaches twice its creator's median (Content Atlas, https://contentatlas.ai/guides/how-often-do-reels-break-out), and that several reels are needed to judge a change.
+Leave out promises about views. If the user asks how it will do, say that about 1 reel in 4 reaches twice its creator's median according to Content Atlas in [How often do reels break out?](https://contentatlas.ai/guides/how-often-do-reels-break-out), and that several reels are needed to judge a change.
