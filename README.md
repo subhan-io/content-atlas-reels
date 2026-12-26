@@ -38,14 +38,11 @@ We chose the creators in our figures, and many of them make videos about AI, sof
 
 ## Data and privacy
 
-The plugin is a set of written instructions, with no scripts, hooks or connectors. It doesn't sign in to Instagram or send us anything. What you paste goes to Claude, like the rest of your chat.
+The plugin is a set of written instructions, with no scripts, hooks or connectors. It doesn't sign in to Instagram or send us anything. What you paste goes to Claude, like the rest of your chat. See the [privacy policy](https://github.com/subhan-io/content-atlas-reels/blob/main/PRIVACY.md).
 
-## Install in Claude Code
+## Install
 
-```bash
-git clone https://github.com/subhan-io/content-atlas-reels
-claude --plugin-dir ./content-atlas-reels
-```
+Add Content Atlas Reels from the plugin directory in Claude, then ask one of the questions above. You don't need to name a skill. For Claude Code, follow Anthropic's [guide to installing plugins](https://code.claude.com/docs/en/plugins/install).
 
 ## Help
 

@@ -8,8 +8,8 @@
   "repository": "https://github.com/subhan-io/content-atlas-reels",
   "documentationUrl": "https://github.com/subhan-io/content-atlas-reels#readme",
   "supportUrl": "https://github.com/subhan-io/content-atlas-reels/issues",
-  "privacyPolicyUrl": "https://contentatlas.ai/privacy",
-  "icon": "./icon.png",
+  "privacyPolicyUrl": "https://github.com/subhan-io/content-atlas-reels/blob/main/PRIVACY.md",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": ["instagram", "reels", "hooks", "outliers", "short-form video", "content strategy", "creators"]
 }
