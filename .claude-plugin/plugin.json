@@ -1,7 +1,7 @@
 {
   "name": "content-atlas-reels",
   "displayName": "Content Atlas Reels",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Study Instagram reels against the creator's own normal: check whether a reel is an outlier, work out why it did well, read its early views, write hooks and plan your next one. Uses figures from a study of 3,217 reels.",
   "author": { "name": "Content Atlas", "url": "https://contentatlas.ai" },
   "homepage": "https://contentatlas.ai/guides",
